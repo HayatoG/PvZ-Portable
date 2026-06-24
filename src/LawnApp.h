@@ -194,6 +194,7 @@ public:
 	void							DoBackToMain();
 	void							DoConfirmBackToMain();
 	void							DoNewOptions(bool theFromGameSelector);
+	void							ShowZombatarTOS();
 	void							DoRegister();
 	void							DoRegisterError();
 	bool							CanDoRegisterDialog();
